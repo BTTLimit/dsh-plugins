@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Turn shortcuts",
+    "description": "Moves the conversation view to the previous or next loaded turn with Right Ctrl + Left/Right arrow, in the order of the turn rail on the right edge."
+  }
+}
