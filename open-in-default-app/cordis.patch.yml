@@ -1,0 +1,3 @@
+- insert:
+    - id: open-in-default-app
+      name: '@local/open-in-default-app'

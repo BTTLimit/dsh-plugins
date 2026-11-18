@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Open files in the default app",
+    "description": "A file link clicked in the conversation opens on the desktop instead of the right Sidebar preview: the operating system's file association, or a preferred application per extension (.lua opens in Visual Studio Code). Desktop only; the Sidebar preview returns when the native open is refused or does not answer."
+  }
+}
