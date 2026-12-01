@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Content search",
+    "description": "A sidebar panel that searches message content across every session and highlights the matched text inside the conversation you open."
+  }
+}
