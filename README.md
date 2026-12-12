@@ -2,6 +2,36 @@
 
 四个 [DeepSeek Harness](https://github.com/deepseek-ai) 的 Web 客户端插件，都是自用的小工具，按需装。
 
+## 功能
+
+- **content-search**：侧边栏「内容搜索」，搜所有会话的消息正文，点结果打开会话并用 CSS Custom Highlight 高亮命中
+- **open-in-default-app**：会话里的文件链接交给**本机应用**打开，不走右侧预览；可按扩展名指定首选应用
+- **chat-turn-nav**：`右 Ctrl + ←/→` 按「轮」跳转，落点与点右侧 turn rail 一致
+- **chat-auto-expand**：自动展开思考块与工具详情，手动折叠过的行不会再被展开
+
+## 安装
+
+在 DSH 的 profile 目录（`%USERPROFILE%\.dsh\profiles\<profile>`）里：
+
+1. `package.json` 的 `dependencies` 加一条 link 依赖：
+
+   ```json
+   "@local/content-search": "link:C:/path/to/dsh-plugins/content-search"
+   ```
+
+2. 同一个文件的 `dsh.profile.bundles` 数组里加上包名。
+3. 重启 DSH。
+
+## 使用
+
+- 四个插件都**没有构建步骤**，`client.js` 就是最终产物，改完热加载或重启即可生效。
+- 各自的功能与注意事项见对应目录的 README。
+
+<details>
+<summary>详细说明（原有内容）</summary>
+
+四个 [DeepSeek Harness](https://github.com/deepseek-ai) 的 Web 客户端插件，都是自用的小工具，按需装。
+
 | 目录 | 作用 | 体量 |
 | --- | --- | --- |
 | [`content-search`](content-search/) | 侧边栏「内容搜索」：搜所有会话的**消息正文**，点结果打开会话并高亮命中 | 28 KB |
@@ -44,3 +74,5 @@ DSH 的插件就是一个 npm 包：`package.json` 里声明 `dsh.client` / `dsh
 ## 许可
 
 [MIT](LICENSE)
+
+</details>
